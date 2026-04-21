@@ -16,9 +16,9 @@ const links = [
   },
   {
     label: 'Instagram',
-    href: 'https://www.instagram.com/',
+    href: 'https://www.instagram.com/tofuhello/',
     icon: Instagram,
-    description: '@yourhandle',
+    description: '@tofuhello',
   },
   {
     label: 'Email',
@@ -37,11 +37,11 @@ export default function Contact() {
         transition={{ duration: 0.4 }}
         className="mb-14"
       >
-        <h1 className="text-4xl font-bold text-[#111] mb-3">
-          let's connect<span className="text-accent">.</span>
+        <h1 className="text-4xl font-semibold text-navy mb-3">
+          let's connect<span className="text-accent">!</span>
         </h1>
-        <p className="text-[#666] text-sm max-w-md">
-          Whether it's a collaboration, opportunity, or just to say hi — I'd love to hear from you.
+        <p className="text-muted text-sm max-w-md">
+          you can find me on any of these platforms.
         </p>
       </motion.div>
 
@@ -61,14 +61,14 @@ export default function Contact() {
               hidden: { opacity: 0, y: 16 },
               visible: { opacity: 1, y: 0, transition: { duration: 0.4 } },
             }}
-            className="group flex items-center gap-4 bg-white border border-[#E5E7EB] rounded-xl p-5 transition-all duration-200 hover:border-accent/40 hover:shadow-[0_4px_20px_rgba(37,99,235,0.08)]"
+            className="group flex items-center gap-4 bg-card border border-border rounded-xl p-5 transition-all duration-200 hover:border-accent/40 hover:shadow-[0_4px_20px_rgba(30,58,95,0.08)]"
           >
-            <div className="shrink-0 w-10 h-10 rounded-full bg-blue-50 flex items-center justify-center text-accent transition-colors duration-200 group-hover:bg-accent group-hover:text-white">
+            <div className="shrink-0 w-10 h-10 rounded-full bg-tag flex items-center justify-center text-accent transition-colors duration-200 group-hover:bg-accent group-hover:text-page">
               <Icon size={18} />
             </div>
             <div>
-              <p className="text-sm font-semibold text-[#111]">{label}</p>
-              <p className="text-xs text-[#888] mt-0.5">{description}</p>
+              <p className="text-sm font-semibold text-navy">{label}</p>
+              <p className="text-xs text-muted mt-0.5">{description}</p>
             </div>
           </motion.a>
         ))}

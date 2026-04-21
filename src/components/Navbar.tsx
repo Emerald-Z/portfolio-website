@@ -9,9 +9,10 @@ const links = [
 
 export default function Navbar() {
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-[#FAFAFA]/90 backdrop-blur-sm border-b border-[#E5E7EB]">
+    <header className="fixed top-0 left-0 right-0 z-50 bg-page/90 backdrop-blur-sm border-b border-border">
       <nav className="max-w-5xl mx-auto px-6 h-14 flex items-center justify-between">
-        <NavLink to="/" className="text-sm font-semibold tracking-wide text-[#111] hover:text-accent transition-colors duration-200">
+        <NavLink to="/" className="flex items-center gap-2 text-sm font-semibold tracking-wide text-navy hover:text-accent transition-colors duration-200">
+          <img src="/favicon.svg" alt="" className="w-6 h-6 rounded" />
           emerald zhang
         </NavLink>
         <ul className="flex items-center gap-7">
@@ -21,8 +22,10 @@ export default function Navbar() {
                 to={to}
                 end={to === '/'}
                 className={({ isActive }) =>
-                  `text-sm lowercase tracking-wide transition-colors duration-200 ${
-                    isActive ? 'text-accent font-medium' : 'text-[#666] hover:text-[#111]'
+                  `text-sm lowercase tracking-wide transition-colors duration-200 pb-0.5 border-b-2 ${
+                    isActive
+                      ? 'text-accent border-accent'
+                      : 'text-muted border-transparent hover:text-navy hover:border-navy'
                   }`
                 }
               >

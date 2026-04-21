@@ -4,10 +4,17 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        sans: ['Space Grotesk', 'sans-serif'],
+        sans: ['Outfit', 'sans-serif'],
       },
       colors: {
-        accent: '#2563EB',
+        accent: '#243A5E',   // Midnight Blue — name, active nav, tags
+        page: '#EDF4FA',     // Cloud Blue — page background
+        card: '#F5F9FD',     // near-white blue — card surfaces
+        navy: '#243A5E',     // Midnight Blue — primary text
+        muted: '#5F86A6',    // Dusty Denim — secondary text
+        subtle: '#8FB6D8',   // Calm Ocean — faded text (hello, dates)
+        border: '#C7E3F3',   // Powder Sky — borders
+        tag: '#D6EAF5',      // light blue — tag backgrounds
       },
     },
   },

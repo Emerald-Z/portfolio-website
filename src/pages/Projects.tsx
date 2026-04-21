@@ -11,16 +11,16 @@ export default function Projects() {
         transition={{ duration: 0.4 }}
         className="mb-12"
       >
-        <h1 className="text-4xl font-bold text-[#111] mb-3">
+        <h1 className="text-4xl font-semibold text-navy mb-3">
           projects<span className="text-accent">.</span>
         </h1>
-        <p className="text-[#666] text-sm max-w-lg">
-          A selection of things I've built — spanning robotics, AI, and full-stack web.
+        <p className="text-muted text-sm max-w-lg">
+          some things i've built
         </p>
       </motion.div>
 
       <motion.div
-        className="grid sm:grid-cols-2 gap-5"
+        className="flex flex-col gap-5"
         initial="hidden"
         animate="visible"
         variants={{ visible: { transition: { staggerChildren: 0.08 } } }}
