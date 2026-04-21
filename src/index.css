@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-[#FAFAFA] text-[#111] font-sans antialiased;
+  }
+
+  ::selection {
+    @apply bg-blue-200 text-[#111];
+  }
+}
+
+@layer utilities {
+  .nav-link {
+    @apply text-sm text-[#555] hover:text-accent transition-colors duration-200 lowercase tracking-wide;
+  }
+
+  .nav-link.active {
+    @apply text-accent;
+  }
+}
