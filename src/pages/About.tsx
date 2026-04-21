@@ -37,12 +37,23 @@ const education = {
 
 export default function About() {
   return (
-    <main className="max-w-5xl mx-auto px-6 pb-24">
-      {/* Hero — full viewport height, two column */}
-      <section className="min-h-[calc(100vh-3.5rem)] pt-24 flex flex-col sm:flex-row items-start justify-between gap-6">
-        {/* Left: stacked greeting + bio */}
+    <main className="max-w-5xl mx-auto px-4 sm:px-6 pb-24">
+      {/* Hero */}
+      <section className="min-h-[calc(100vh-3.5rem)] pt-20 sm:pt-24 flex flex-col sm:flex-row items-start justify-between gap-4 sm:gap-6">
+
+        {/* Duck — shown above text on mobile, right side on desktop */}
         <motion.div
-          className="flex-1 flex flex-col justify-center pt-8"
+          className="w-40 sm:hidden self-center"
+          initial={{ opacity: 0, y: 10 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.15, duration: 0.6 }}
+        >
+          <img src="/duck.png" alt="duck" className="w-full" />
+        </motion.div>
+
+        {/* Left: text */}
+        <motion.div
+          className="flex-1 flex flex-col justify-center"
           initial="hidden"
           animate="visible"
           variants={{ visible: { transition: { staggerChildren: 0.1 } } }}
@@ -53,13 +64,13 @@ export default function About() {
           <motion.div variants={fadeUp} custom={1}>
             <FitText className="font-semibold text-subtle">my name is</FitText>
           </motion.div>
-          <motion.div variants={fadeUp} custom={2} className="mb-10">
+          <motion.div variants={fadeUp} custom={2} className="mb-8 sm:mb-10">
             <FitText className="font-semibold text-accent">emerald :o</FitText>
           </motion.div>
 
-          {/* Bio — half width, flush right */}
-          <motion.div variants={fadeUp} custom={3} className="flex justify-end">
-            <div className="w-1/2 text-right">
+          {/* Bio — full width on mobile, half-width flush right on desktop */}
+          <motion.div variants={fadeUp} custom={3} className="sm:flex sm:justify-end">
+            <div className="sm:w-1/2 sm:text-right">
               <p className="text-sm text-muted leading-relaxed">
                 i'm a software engineer! interested in backend and infra
               </p>
@@ -72,9 +83,9 @@ export default function About() {
           </motion.div>
         </motion.div>
 
-        {/* Right: large illustration */}
+        {/* Duck — desktop only (right column) */}
         <motion.div
-          className="shrink-0 w-64 sm:w-80 lg:w-96 self-center sm:self-end pb-8"
+          className="hidden sm:block shrink-0 w-80 lg:w-96 self-center sm:self-end pb-8"
           initial={{ opacity: 0, x: 20 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ delay: 0.25, duration: 0.7, ease: 'easeOut' }}
@@ -85,7 +96,7 @@ export default function About() {
 
       {/* Education */}
       <motion.section
-        className="mb-14 mt-24"
+        className="mb-14 mt-16 sm:mt-24"
         initial={{ opacity: 0, y: 16 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.5, duration: 0.5 }}

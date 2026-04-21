@@ -4,7 +4,7 @@ import { research } from '../data/research'
 
 export default function Research() {
   return (
-    <main className="max-w-5xl mx-auto px-6 pt-28 pb-24">
+    <main className="max-w-5xl mx-auto px-4 sm:px-6 pt-24 sm:pt-28 pb-24">
       <motion.div
         initial={{ opacity: 0, y: 16 }}
         animate={{ opacity: 1, y: 0 }}

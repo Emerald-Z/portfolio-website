@@ -30,7 +30,7 @@ const links = [
 
 export default function Contact() {
   return (
-    <main className="max-w-5xl mx-auto px-6 pt-28 pb-24">
+    <main className="max-w-5xl mx-auto px-4 sm:px-6 pt-24 sm:pt-28 pb-24">
       <motion.div
         initial={{ opacity: 0, y: 16 }}
         animate={{ opacity: 1, y: 0 }}
@@ -46,7 +46,7 @@ export default function Contact() {
       </motion.div>
 
       <motion.div
-        className="grid sm:grid-cols-2 gap-4 max-w-2xl"
+        className="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-2xl"
         initial="hidden"
         animate="visible"
         variants={{ visible: { transition: { staggerChildren: 0.08 } } }}
