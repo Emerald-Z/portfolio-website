@@ -35,14 +35,17 @@ export default function Contact() {
         initial={{ opacity: 0, y: 16 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.4 }}
-        className="mb-14"
+        className="mb-14 flex items-center gap-5"
       >
-        <h1 className="text-4xl font-semibold text-navy mb-3">
-          let's connect<span className="text-accent">!</span>
-        </h1>
-        <p className="text-muted text-sm max-w-md">
-          you can find me on any of these platforms.
-        </p>
+        <div>
+          <h1 className="text-4xl font-semibold text-navy mb-3">
+            let's connect<span className="text-accent">!</span>
+          </h1>
+          <p className="text-muted text-sm max-w-md">
+            you can find me on any of these platforms.
+          </p>
+        </div>
+        <img src="/monke.png" alt="" className="h-20 w-auto object-contain" />
       </motion.div>
 
       <motion.div

@@ -30,7 +30,7 @@ export default function Navbar() {
           to="/"
           className="flex items-center gap-2 text-sm font-semibold tracking-wide text-navy hover:text-accent transition-colors duration-200"
         >
-          <img src="/favicon.svg" alt="" className="w-6 h-6 rounded" />
+          <img src="/monke.png" alt="" className="w-6 h-6 rounded" />
           emerald zhang
         </NavLink>
 

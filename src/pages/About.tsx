@@ -43,12 +43,12 @@ export default function About() {
 
         {/* Duck — shown above text on mobile, right side on desktop */}
         <motion.div
-          className="w-40 sm:hidden self-center"
+          className="w-40 sm:hidden self-end"
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.15, duration: 0.6 }}
         >
-          <img src="/duck.png" alt="duck" className="w-full" />
+          <img src="/monkebg.png" alt="" className="w-full" />
         </motion.div>
 
         {/* Left: text */}
@@ -85,12 +85,12 @@ export default function About() {
 
         {/* Duck — desktop only (right column) */}
         <motion.div
-          className="hidden sm:block shrink-0 w-80 lg:w-96 self-center sm:self-end pb-8"
+          className="hidden sm:block shrink-0 w-80 lg:w-96 self-end -mr-6"
           initial={{ opacity: 0, x: 20 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ delay: 0.25, duration: 0.7, ease: 'easeOut' }}
         >
-          <img src="/duck.png" alt="duck" className="w-full" />
+          <img src="/monkebg.png" alt="" className="w-full" />
         </motion.div>
       </section>
 
