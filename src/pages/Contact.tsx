@@ -10,9 +10,9 @@ const links = [
   },
   {
     label: 'GitHub',
-    href: 'https://github.com/ejzhang',
+    href: 'https://github.com/Emerald-Z',
     icon: Github,
-    description: 'ejzhang',
+    description: 'Emerald-Z',
   },
   {
     label: 'Instagram',
